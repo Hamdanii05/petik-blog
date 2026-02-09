@@ -1,9 +1,10 @@
-import Navbar from "../../Component/Navbar/Navbar"
-
+import MyNavbar from "../../Component/MyNavbar/MyNavbar"
+import Footer from "../../Component/Footer/Footer"
+import { Container } from "react-bootstrap"
 const About = () => {
     return(
-        <div>
-        <Navbar />
+        <div className='d-flex min-vh-100 flex-column'>
+        <Container className="flex-fill">
         <h1>About PeTIK Blog</h1>
         <p>
             Lorem ipsum dolor sit, amet consectetur adipisicing elit.
@@ -14,6 +15,7 @@ const About = () => {
             Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat libero exercitationem et quas quia, 
             veritatis mollitia impedit ea ex quidem assumenda quod quis velit doloremque asperiores magnam repellendus corrupti porro?
         </p>
+        </Container>
         </div>
     )
 }

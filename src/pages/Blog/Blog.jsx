@@ -1,13 +1,12 @@
 import Article from "../../Component/Article/Article";
-import Navbar from "../../Component/Navbar/Navbar";
-import post from "../../post.json"
+import Footer from "../../Component/Footer/Footer";
+import MyNavbar from "../../Component/MyNavbar/MyNavbar";
+
 
 const Blog = () => {
     return(
         <div>
-        <Navbar />
-            <h1>Daftar Artikel</h1>
-            <Article post={post} />
+            <Article />
         </div>
     )
 }
